@@ -37,5 +37,4 @@ Enfocado en construir una base sólida en **ingeniería de software, manejo de d
 ---
 
 ### 📫 Contacto
-- 💼 **LinkedIn:** [![LinkedIn](https://shields.io)]([https://linkedin.com](https://www.linkedin.com/in/cristofer-vilca-valle-51469418a/))
 - 📧 **Correo:** crishovilca10@gmail.com
