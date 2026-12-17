@@ -50,7 +50,15 @@ I'm a Systems and Informatics Engineering student building a strong foundation i
 - **Data analytics:** exploratory analysis and dashboards.
 - **Machine learning:** predictive models and reproducible experiments.
 
-Projects will be added here as they are completed.
+### Active learning repositories
+
+| Repository | Focus |
+| --- | --- |
+| [Python Practice](https://github.com/cristofervilca/python-practice) | Python foundations and practical exercises |
+| [SQL Practice](https://github.com/cristofervilca/sql-practice) | Relational databases and analytical SQL |
+| [Career Notes](https://github.com/cristofervilca/career-notes) | Public technical learning roadmap |
+
+Completed projects will be added as they become available.
 
 ## 🎯 Current goals
 
