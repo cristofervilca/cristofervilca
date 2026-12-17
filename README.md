@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:164E63,100:0891B2&height=200&section=header&text=AI%20%26%20ML%20Journey&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="AI and ML Journey" width="100%" />
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2239,100:0891B2&height=200&section=header&text=AI%20and%20ML%20Journey&fontSize=40&fontColor=FFFFFF" alt="AI and ML Journey" />
+
 
 # Hi there! 👋
 
